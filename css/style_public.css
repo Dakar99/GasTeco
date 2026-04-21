@@ -1,0 +1,278 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+/* Generic card layout */
+.card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.card-header {
+  height: 70px;
+  background: linear-gradient(90deg, #ffcc00, #ff0000);
+}
+
+.card-body {
+  padding: 20px 22px 24px;
+}
+
+.card-footer {
+  background: #0f7a1e;
+  color: #fff;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+h1, h2 {
+  margin: 0 0 8px;
+  color: #0f7a1e;
+}
+
+p {
+  margin: 4px 0;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #cfd4da;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #0f7a1e;
+  box-shadow: 0 0 0 2px rgba(15,122,30,.2);
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  background: #0f7a1e;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #0c5d17;
+}
+
+.msg {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* ===== MENSAJES DE PHP (limpios) ===== */
+
+.msg.ok {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  border-left: 5px solid #28a745;
+}
+
+.msg.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  border-left: 5px solid #dc3545;
+}
+
+.numero,
+.folio {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #0d6efd;
+  margin: 6px 0;
+}
+
+small {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+/* Botones de acción genéricos */
+
+.btn-link,
+.btn-wa,
+.btn-pedido,
+a.btn {
+  display: block;
+  margin-top: 12px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.btn-pedido {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.btn-pedido:hover {
+  background: #0b5ed7;
+}
+
+.btn-wa {
+  background: #25D366;
+  color: #fff;
+}
+
+.btn-wa:hover {
+  background: #1ebe5a;
+}
+
+a.btn {
+  background: #0f7a1e;
+  color: #fff;
+}
+
+a.btn.secondary {
+  background: #0d6efd;
+}
+
+a.btn.logout {
+  background: #dc3545;
+}
+
+/* ===== VALIDACIÓN VISUAL ===== */
+
+input.is-valid,
+textarea.is-valid {
+  border: 2px solid #28a745 !important;
+}
+
+input.is-invalid,
+textarea.is-invalid {
+  border: 2px solid #dc3545 !important;
+}
+
+
+/* Botón desactivado visualmente */
+#btnRegistrar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Alerta interna para "rellena los campos" */
+.alerta-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-left: 5px solid #dc3545;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-weight: 500;
+  display: block;
+}
+
+/* Por si luego quieres usar una alerta verde de éxito interna */
+.alerta-exito {
+  background-color: #d4edda;
+  color: #155724;
+  border-left: 5px solid #28a745;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-weight: 500;
+  display: none;
+}
+
+.ticket {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.ticket hr {
+    border: none;
+    border-top: 1px dashed #ccc;
+    margin: 10px 0;
+}
+
+.bancos-btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Botones base */
+.btn-banco {
+  flex: 1; /* 👈 esto hace que estén en la misma fila */
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* BBVA */
+.btn-banco.bbva {
+  background: #072146; /* azul BBVA */
+}
+
+/* Banorte */
+.btn-banco.banorte {
+  background: #E30613; /* rojo Banorte */
+}
+
+/* Hover */
+.btn-banco:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Activo */
+.btn-banco.activo {
+  box-shadow: 0 0 0 3px #00000030;
+}

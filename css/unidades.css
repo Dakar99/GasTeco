@@ -1,0 +1,210 @@
+/* ===========================
+   ESTILOS PANEL SUPERIOR
+=========================== */
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.top-bar {
+    background: linear-gradient(90deg, #ffcc00, #ff0000);
+    color: #fff;
+    padding: 8px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.top-bar .title { font-weight: bold; }
+
+.top-bar .links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 12px;
+    font-weight: bold;
+}
+
+/* ===========================
+   CONTENEDOR PRINCIPAL
+=========================== */
+
+.panel-wrapper {
+    max-width: 1300px;
+    margin: 12px auto 20px;
+    padding: 0 10px;
+}
+
+.panel-subtitle {
+    background: #ffffff;
+    border-radius: 6px 6px 0 0;
+    padding: 6px 10px;
+    border: 1px solid #d0d0d0;
+    border-bottom: none;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.panel-box {
+    background: #e3f5e5;
+    border: 1px solid #b8dfbc;
+    border-radius: 0 0 8px 8px;
+    padding: 8px;
+}
+
+/* ===========================
+        ALERTAS
+=========================== */
+
+.alert-panel {
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border-left: 5px solid #28a745;
+}
+
+.alert-danger {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 5px solid #dc3545;
+}
+
+/* ===========================
+        TABLA
+=========================== */
+
+.tabla-panel {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tabla-panel th,
+.tabla-panel td {
+    padding: 6px 8px;
+    vertical-align: top;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.tabla-panel th {
+    background: #0f7a1e;
+    color: #fff;
+    font-weight: bold;
+    text-align: left;
+}
+
+.tabla-panel tr:nth-child(even) td {
+    background: #f9fff9;
+}
+
+/* ===========================
+        BADGES
+=========================== */
+
+.badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    color: #fff;
+}
+
+.badge-activa {
+    background: #28a745;
+}
+
+.badge-inactiva {
+    background: #6c757d;
+}
+
+/* ===========================
+        BOTONES
+=========================== */
+
+.btn-mini {
+    display: inline-block;
+    padding: 3px 8px;
+    font-size: 0.75rem;
+    border-radius: 14px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primario { background:#0d6efd; color:#fff; }
+.btn-primario:hover { background:#0b5ed7; }
+
+.btn-peligro { background:#dc3545; color:#fff; }
+.btn-peligro:hover { background:#c82333; }
+
+.btn-secundario { background:#6c757d; color:#fff; }
+.btn-secundario:hover { background:#5a6268; }
+
+.btn-agregar { background:#0f7a1e; color:#fff; }
+.btn-agregar:hover { background:#0c5d17; }
+
+/* ===========================
+        FORMULARIOS
+=========================== */
+
+.form-panel {
+    background:#fff;
+    border-radius:6px;
+    padding:10px 12px;
+    border:1px solid #d0d0d0;
+    margin-top:8px;
+}
+
+.form-row {
+    margin-bottom:8px;
+}
+
+.form-row label {
+    display:block;
+    font-size:0.8rem;
+    font-weight:bold;
+    margin-bottom:2px;
+    color:#333;
+}
+
+.form-row input,
+.form-row select {
+    width:100%;
+    padding:5px 6px;
+    font-size:0.8rem;
+    border-radius:4px;
+    border:1px solid #cfd4da;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+    outline:none;
+    border-color:#0f7a1e;
+    box-shadow:0 0 0 2px rgba(15,122,30,.2);
+}
+
+.form-check {
+    margin-top:4px;
+    font-size:0.8rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .tabla-panel th, .tabla-panel td {
+        font-size: 0.75rem;
+    }
+}
